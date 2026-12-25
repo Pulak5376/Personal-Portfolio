@@ -1,0 +1,5 @@
+baseURL = "https://YOUR-USERNAME.github.io/portfolio/"
+title = "Pulak Deb Nath"
+disableKinds = ["taxonomy","term","RSS"]
+[params]
+description = "MSc student in CSE at Daffodil International University, working on computer vision and deep learning."
