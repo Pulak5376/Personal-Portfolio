@@ -11,6 +11,7 @@ jobs:
         with: {hugo-version: latest}
       - uses: actions/configure-pages@v5
         id: p
+        with: {enablement: true}
       - run: hugo --minify --baseURL "${{ steps.p.outputs.base_url }}/"
       - uses: actions/upload-pages-artifact@v3
         with: {path: public}
