@@ -1,0 +1,5 @@
+{{ define "main" }}
+<h1 class="p-title">{{ .Title }}</h1>
+<p>All eight are open on Mendeley Data. Each name links to its page, with the files, contributors and DOI.</p>
+{{ partial "datasets.html" (dict "about" true) }}
+{{ end }}

@@ -1,40 +1,63 @@
-role: "MSc student in CSE (Data Science) and Teaching Assistant"
-intro: "I apply computer vision and deep learning to problems in agriculture and healthcare."
 email: "nath15-5376@diu.edu.bd"
-links: []   # e.g. - {name: GitHub, url: "https://github.com/you"}
-about:
-  - "I am an MSc student in Computer Science and Engineering at Daffodil International University, where I completed my BSc with a CGPA of 3.69 out of 4.00."
-  - "My research interests are computer vision, deep learning, and their use in agricultural and healthcare technology."
-stats:
-  - {n: "8", l: "conference papers published or presented"}
-  - {n: "8", l: "open datasets on Mendeley Data"}
-  - {n: "3.69", l: "BSc CGPA out of 4.00"}
-experience:
-  - {when: "Apr 2026 to present", title: "Teaching Assistant", org: "Dept. of CSE, Daffodil International University"}
-  - {when: "From Jul 2025", title: "Undergraduate Researcher", org: "Health Informatics Research Lab (HiRL)", text: "Research on image processing and machine learning applications."}
-  - {when: "Jan to Jun 2025", title: "Undergraduate Researcher", org: "4IR Research Cell, DIU", text: "Research on deep learning and machine learning applications."}
-education:
-  - {when: "Ongoing", title: "MSc in CSE (Major in Data Science)", org: "Daffodil International University"}
-  - {when: "2022 to 2025", title: "BSc in CSE", org: "Daffodil International University, CGPA 3.69/4.00"}
-  - {when: "2018 to 2020", title: "Higher Secondary Certificate", org: "BAF Shaheen College Shamshernagar, GPA 5.00/5.00"}
-  - {when: "2017 to 2018", title: "Secondary School Certificate", org: "Kali Prasad High School, GPA 5.00/5.00"}
-skills:
-  Programming: [C, Python, TensorFlow, PyTorch, Scikit-learn, LaTeX]
-  Strengths: [Research mentoring, Scientific communication, Team leadership, Problem solving]
-projects:
-  - {title: "Smart Agriculture Monitoring and Automation", meta: "IoT, team leader, 2025", text: "Tracks light, soil moisture and water level, shows live data in Blynk, and switches the water pump automatically."}
-  - {title: "Let’s Explore Bangladesh", meta: "Web, team member, 2025", text: "A travel guide to destinations, local traditions and food, browsable by region and category."}
+links:
+  - {name: "Google Scholar", url: "https://scholar.google.com/citations?user=7b__oVgAAAAJ&hl=en"}
+  - {name: "GitHub", url: "https://github.com/Pulak5376"}
+intro:
+  - "I am an MSc student and teaching assistant in Computer Science and Engineering at Daffodil International University, Dhaka."
+  - "My research is in computer vision. Most of it is about recognising plant diseases from leaf photos, and I have also worked on diabetic retinopathy, road signs and traditional crafts."
+interests: [Computer vision, deep learning, artificial intelligence, machine learning, agricultural technology, healthcare technology, mobile computing, educational technology]
+
+# selected: true shows the paper on the home page
 publications:
-  - {year: 2026, title: "Automated rice variety classification using CNN and SHAP interpretability: A study on Bangladeshi rice seeds", venue: "Lecture Notes in Networks and Systems", doi: "10.1007/978-3-032-15346-3_11"}
-  - {year: 2026, title: "SO-EnsNet: An ensemble model for sweet orange leaf disease classification", venue: "Lecture Notes in Networks and Systems", doi: "10.1007/978-3-032-15764-5_43"}
-  - {year: 2026, title: "Analysis of domain shift and probability-level late fusion in CNN-based pumpkin leaf disease classification", venue: "IEEE WIECON-ECE (presented)"}
-  - {year: 2025, title: "Bangladeshi road traffic sign detection and navigation using deep learning", venue: "ECCE", doi: "10.1109/ecce64574.2025.11013489"}
-  - {year: 2025, title: "Traditional art and craft item recognition using deep learning", venue: "ECCE", doi: "10.1109/ecce64574.2025.11013395"}
-  - {year: 2025, title: "MedLeafNet: A novel CNN framework for interpretable multi-species medicinal leaf disease classification using SHAP and LIME", venue: "ICCIT", doi: "10.1109/iccit68739.2025.11491517"}
-  - {year: 2025, title: "Rank_MRX: An explainable deep ensemble framework with SHAP integration for accurate multi-stage diabetic retinopathy detection", venue: "ICCIT", doi: "10.1109/iccit68739.2025.11491814"}
-  - {year: 2025, title: "RubberViT-Lite: A lightweight Vision Transformer for accurate classification of rubber leaf diseases with explainable AI", venue: "IDAA (presented)"}
-datasets: [BDRubberLeaf, CitrusLeafVision, Betel_Leaf, Cactus, MedicinalLeafBD, JavaPlumLeaf, HogPlumLeaf, BDRoadSigns]
-awards:
-  - "President’s Scout Award, Bangladesh Scouts (2017)"
-  - "Duke of Edinburgh’s Award (Bronze)"
-  - "Assistant General Secretary, DIU CPC (2023–2024)"
+  - {year: 2026, topic: "Agriculture", selected: true, title: "SO-EnsNet: An ensemble model for sweet orange leaf disease classification", authors: "Al Rahat, A., Enam, Md. A., Ayon, R., **Nath, P. D.**, Arpon, Md. A. S., & Rafid, M. E. A.", venue: "Lecture Notes in Networks and Systems, 607–618", doi: "10.1007/978-3-032-15764-5_43"}
+  - {year: 2026, topic: "Agriculture", title: "Automated rice variety classification using CNN and SHAP interpretability: A study on Bangladeshi rice seeds", authors: "Ayon, R., Al Rahat, A., Iftekharul Alam, Md., Asif Shahriar Arpon, Md., **Nath, P. D.**, & Zaman, Z.", venue: "Lecture Notes in Networks and Systems, 150–161", doi: "10.1007/978-3-032-15346-3_11"}
+  - {year: 2026, topic: "Agriculture", title: "Analysis of domain shift and probability-level late fusion in CNN-based pumpkin leaf disease classification", venue: "IEEE WIECON-ECE 2026", status: "Presented"}
+  - {year: 2025, topic: "Healthcare", selected: true, title: "Rank_MRX: An explainable deep ensemble framework with SHAP integration for accurate multi-stage diabetic retinopathy detection", authors: "Shahriar Arpon, M. A., Raha, B. A., Siam, M. S., Shitol, M. I., **Nath, P. D.**, & Fayaz, S. A.", venue: "28th International Conference on Computer and Information Technology (ICCIT), 2623–2628", doi: "10.1109/iccit68739.2025.11491814"}
+  - {year: 2025, topic: "Agriculture", selected: true, title: "MedLeafNet: A novel CNN framework for interpretable multi-species medicinal leaf disease classification using SHAP and LIME", authors: "Rafee, S. A. B., Arpon, M. A. S., Islam, M. A., Oishy, F. A., Ahmed, S. R., & **Nath, P. D.**", venue: "28th International Conference on Computer and Information Technology (ICCIT), 2389–2394", doi: "10.1109/iccit68739.2025.11491517"}
+  - {year: 2025, topic: "Road signs", selected: true, title: "Bangladeshi road traffic sign detection and navigation using deep learning", authors: "Komol, T. A., Riti, R. J., **Nath, P. D.**, Al Noman, A., Sharmin, S., & Noori, S. R. H.", venue: "International Conference on Electrical, Computer and Communication Engineering (ECCE), 1–6", doi: "10.1109/ecce64574.2025.11013489"}
+  - {year: 2025, topic: "Crafts", title: "Traditional art and craft item recognition using deep learning", authors: "Komol, T. A., Riti, R. J., **Nath, P. D.**, Datta, S., Sharmin, S., & Noori, S. R. H.", venue: "International Conference on Electrical, Computer and Communication Engineering (ECCE), 1–6", doi: "10.1109/ecce64574.2025.11013395"}
+  - {year: 2025, topic: "Agriculture", title: "RubberViT-Lite: A lightweight Vision Transformer for accurate classification of rubber leaf diseases with explainable AI", venue: "International Conference on Intelligent Data Analysis and Applications (IDAA 2025)", status: "Presented"}
+
+# image and class counts come from each dataset's Mendeley Data page
+datasets:
+  - {name: MedicinalLeafBD, id: 2p2k5bt2pg, images: 8500, classes: 20, about: "Medicinal plant leaves found in Bangladesh"}
+  - {name: BDRoadSigns, id: rnkd74xdtr, images: 5135, classes: 18, about: "Bangladeshi traffic signs, photographed in Dhaka, Rajshahi and elsewhere"}
+  - {name: BDRubberLeaf, id: 4kjz78m7x5, images: 4066, classes: 8, about: "Rubber leaf diseases, from a rubber garden in Sreemangal"}
+  - {name: Java Plum Leaf, id: cv6tvb5wck, images: 2940, classes: 10, about: "Java plum leaf conditions, collected in Ashulia, Savar"}
+  - {name: BDHogPlumLeaf, id: n735p2mzfy, images: 2755, classes: 6, about: "Hog plum (deshi amra) leaf diseases, collected in Sylhet"}
+  - {name: Paan_Pata, id: 47d4txp3dx, images: 2400, classes: 3, about: "Betel leaf diseases from Khashia Punji, Sreemangal. The count includes augmented images."}
+  - {name: CitrusLeafVision, id: 4dmgghmj3n, images: 1238, classes: 8, about: "Lemon leaf diseases, collected in Kamalganj, Moulvibazar"}
+  - {name: Cactus, id: 584brzwsrs, images: 729, classes: 5, about: "Cactus types from nurseries in Khagan, Ashulia and Savar"}
+
+projects:
+  - title: "Smart agriculture monitoring and automation"
+    meta: "IoT, 2025. Team leader."
+    text: "A field monitor that reads light, soil moisture and water level, and runs the water pump on its own."
+    points:
+      - "LDR, soil moisture and water level sensors track field conditions in real time."
+      - "Live readings and alerts go to a phone through Blynk IoT, which also allows remote control."
+      - "The pump switches on and off with the water level, so water is not wasted."
+  - title: "Let’s Explore Bangladesh"
+    meta: "Web, 2025. Team member."
+    text: "A travel website for Bangladesh, built with Laravel."
+    code: "https://github.com/Pulak5376/Let-s_Explore_Bangladesh"
+    points:
+      - "Describes tourist spots, heritage sites and natural attractions, with photos."
+      - "Visitors can browse places by region or category."
+      - "Covers local traditions, food and travel tips."
+
+experience:
+  - {when: "April 2026 to now", title: "Teaching Assistant", org: "Department of CSE, Daffodil International University"}
+  - {when: "From July 2025", title: "Undergraduate Researcher", org: "Health Informatics Research Lab (HiRL), Daffodil International University", text: "Image processing and machine learning applications."}
+  - {when: "January to June 2025", title: "Undergraduate Researcher", org: "4IR Research Cell, Daffodil International University", text: "Deep learning and machine learning applications."}
+education:
+  - {when: "Ongoing", title: "MSc in Computer Science and Engineering", org: "Daffodil International University, Dhaka", text: "Major in Data Science"}
+  - {when: "2022 to 2025", title: "BSc in Computer Science and Engineering", org: "Daffodil International University, Dhaka", text: "CGPA 3.69 out of 4.00"}
+  - {when: "2018 to 2020", title: "Higher Secondary Certificate, Science", org: "BAF Shaheen College Shamshernagar, Sylhet", text: "GPA 5.00 out of 5.00"}
+  - {when: "2017 to 2018", title: "Secondary School Certificate, Science", org: "Kali Prasad High School, Sylhet", text: "GPA 5.00 out of 5.00"}
+lists:
+  - {name: "Skills", items: ["C and Python", "TensorFlow, PyTorch and Scikit-learn", "Data analysis and visualisation", "LaTeX", "Research mentoring and scientific presentation"]}
+  - {name: "Awards", items: ["President’s Scout Award, Bangladesh Scouts (2017)", "Duke of Edinburgh’s Award, Bronze"]}
+  - {name: "Training", items: ["Computer Vision and Deep Learning for Medical Data Analysis, HiRL bootcamp (2025)", "AI-Powered Productivity Transformation & Strategic Leadership Training"]}
+  - {name: "Volunteering", items: ["IDAA conference, hosted by DIU CSE (2025)", "ICPC (2024)", "Assistant General Secretary, DIU CPC (2023 to 2024)", "BdOI, hosted by DIU CPC (2023)", "NGPC, hosted by DIU CPC (2022)", "3rd Club Carnival (2022)", "DIU Job Utsob (2022)", "BNCC Wing Camping (2019)"]}
+  - {name: "Languages", items: ["Bangla (native)", "English (good)"]}

@@ -1,0 +1,11 @@
+{{ $about := .about }}
+<table class="p-data">
+  <thead><tr><th scope="col">Dataset</th><th scope="col" class="n">Classes</th><th scope="col" class="n">Images</th><th class="b" aria-hidden="true"></th></tr></thead>
+  <tbody>{{ range hugo.Data.cv.datasets }}
+    <tr>
+      <td><a href="https://data.mendeley.com/datasets/{{ .id }}">{{ .name }}</a>{{ if $about }}<span>{{ .about }}</span>{{ end }}</td>
+      <td class="n">{{ .classes }}</td><td class="n">{{ lang.FormatNumber 0 .images }}</td>
+      <td class="b" aria-hidden="true"><i style="width:{{ div (mul .images 100.0) 8500.0 | printf "%.1f" }}%"></i></td>
+    </tr>{{ end }}
+  </tbody>
+</table>

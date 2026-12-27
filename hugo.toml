@@ -1,5 +1,52 @@
-baseURL = "https://YOUR-USERNAME.github.io/portfolio/"
+baseURL = "https://pulak5376.github.io/Personal-Portfolio/"
 title = "Pulak Deb Nath"
-disableKinds = ["taxonomy","term","RSS"]
+theme = "blowfish"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[outputs]
+  home = ["HTML"]
+
+[languages.en]
+  locale = "en"
+  label = "English"
+  weight = 1
+  title = "Pulak Deb Nath"
+  [languages.en.params]
+    displayName = "EN"
+    isoCode = "en"
+    description = "Pulak Deb Nath is an MSc student and teaching assistant at Daffodil International University, working on computer vision for agriculture and healthcare."
+    [languages.en.params.author]
+      name = "Pulak Deb Nath"
+      image = "img/pulak-deb-nath.jpg"
+
 [params]
-description = "MSc student in CSE at Daffodil International University, working on computer vision and deep learning."
+  colorScheme = "slate" # accent colours are set in assets/css/custom.css
+  defaultAppearance = "light"
+  autoSwitchAppearance = true
+  enableSearch = false
+  disableImageZoom = true
+  defaultSocialImage = "img/pulak-deb-nath.jpg"
+  [params.header]
+    layout = "basic"
+  [params.footer]
+    showAppearanceSwitcher = true
+    showScrollToTop = true
+
+[[menus.main]]
+  name = "Publications"
+  pageRef = "publications"
+  weight = 10
+[[menus.main]]
+  name = "Datasets"
+  pageRef = "datasets"
+  weight = 20
+[[menus.main]]
+  name = "Projects"
+  pageRef = "projects"
+  weight = 30
+[[menus.main]]
+  name = "CV"
+  pageRef = "cv"
+  weight = 40
