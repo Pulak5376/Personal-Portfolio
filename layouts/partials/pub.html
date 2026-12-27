@@ -1,5 +1,0 @@
-<li id="{{ .id }}">
-  <h3>{{ with .doi }}<a href="https://doi.org/{{ . }}">{{ $.title }}</a>{{ else }}{{ .title }}{{ end }}</h3>
-  {{ with .authors }}<p>{{ . | markdownify }}</p>{{ end }}
-  <p class="meta">{{ replaceRE `(\d)–(\d)` "$1⁠–⁠$2" .venue }}.{{ if not (in .venue (string .year)) }} {{ .year }}.{{ end }}{{ with .status }} {{ . }}.{{ end }}</p>
-</li>

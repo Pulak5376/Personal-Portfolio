@@ -1,5 +1,0 @@
-<ul class="marks">{{ range hugo.Data.cv.datasets }}
-  <li><a href="https://data.mendeley.com/datasets/{{ .id }}">
-    <span class="m {{ .shape }}" aria-hidden="true">{{ range seq (math.Round (div .images 50.0) | int) }}<i></i>{{ end }}</span>
-    <b><span>{{ replaceRE `([a-z_])([A-Z])` "$1<wbr>$2" .name | safeHTML }}</span></b> <span>{{ lang.FormatNumber 0 .images }} images</span> <span>{{ .classes }} classes</span></a></li>{{ end }}
-</ul>
