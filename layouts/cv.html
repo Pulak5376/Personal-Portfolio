@@ -1,11 +1,13 @@
 {{ define "main" }}
 {{ $d := hugo.Data.cv }}
-<h1 class="p-title">{{ .Title }}</h1>
-<p><a class="p-a" href="{{ "cv.pdf" | relURL }}">Download as PDF</a></p>
+<div class="band pale page">
+<h1>{{ .Title }}</h1>
+<p class="links"><a href="{{ "cv.pdf" | relURL }}">Download as PDF</a></p>
 {{ range slice (slice "Experience" $d.experience) (slice "Education" $d.education) }}
-<section class="p-sec"><h2>{{ index . 0 }}</h2>
-<dl class="p-time">{{ range index . 1 }}<dt>{{ .when }}</dt><dd><h3>{{ .title }}</h3><p>{{ .org }}</p>{{ with .text }}<p class="p-meta">{{ . }}</p>{{ end }}</dd>{{ end }}</dl></section>
+<section class="row"><h2>{{ index . 0 }}</h2>
+<dl>{{ range index . 1 }}<dt>{{ .when }}</dt><dd><h3>{{ .title }}</h3><p>{{ .org }}</p>{{ with .text }}<p class="meta">{{ . }}</p>{{ end }}</dd>{{ end }}</dl></section>
 {{ end }}
-<section class="p-sec"><h2>Research interests</h2><p>{{ delimit $d.interests ", " }}.</p></section>
-{{ range $d.lists }}<section class="p-sec"><h2>{{ .name }}</h2><ul class="p-ul">{{ range .items }}<li>{{ . }}</li>{{ end }}</ul></section>{{ end }}
+<section class="row"><h2>Research interests</h2><p>{{ delimit $d.interests ", " }}.</p></section>
+{{ range $d.lists }}<section class="row"><h2>{{ .name }}</h2><ul>{{ range .items }}<li>{{ . }}</li>{{ end }}</ul></section>{{ end }}
+</div>
 {{ end }}

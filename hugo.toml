@@ -22,17 +22,17 @@ disableKinds = ["taxonomy", "term", "RSS"]
       image = "img/pulak-deb-nath.jpg"
 
 [params]
-  colorScheme = "slate" # accent colours are set in assets/css/custom.css
+  colorScheme = "slate" # page colours are set in assets/css/custom.css
   defaultAppearance = "light"
-  autoSwitchAppearance = true
+  autoSwitchAppearance = false
   enableSearch = false
   disableImageZoom = true
   defaultSocialImage = "img/pulak-deb-nath.jpg"
   [params.header]
     layout = "basic"
   [params.footer]
-    showAppearanceSwitcher = true
-    showScrollToTop = true
+    showAppearanceSwitcher = false
+    showScrollToTop = false
 
 [[menus.main]]
   name = "Publications"

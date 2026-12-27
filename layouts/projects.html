@@ -1,8 +1,10 @@
 {{ define "main" }}
-<h1 class="p-title">{{ .Title }}</h1>
+<div class="band warm page">
+<h1>{{ .Title }}</h1>
 {{ range hugo.Data.cv.projects }}
-<section class="p-sec"><h2>{{ .title }}</h2><p class="p-meta">{{ .meta }}</p><p>{{ .text }}</p>
-<ul class="p-ul">{{ range .points }}<li>{{ . }}</li>{{ end }}</ul>
-{{ with .code }}<p class="p-more"><a href="{{ . }}">Source code on GitHub</a></p>{{ end }}</section>
+<section class="project"><div><h2>{{ .title }}</h2><p class="meta">{{ .meta }}</p></div>
+<div><p class="lead">{{ .text }}</p><ul>{{ range .points }}<li>{{ . }}</li>{{ end }}</ul>
+{{ with .code }}<p class="links"><a href="{{ . }}">Source code on GitHub</a></p>{{ end }}</div></section>
 {{ end }}
+</div>
 {{ end }}
