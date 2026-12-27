@@ -1,3 +1,5 @@
-<style>{{ range slice 400 500 600 700 }}
+<link rel="preload" as="font" type="font/woff2" crossorigin href="{{ "fonts/anybody-latin.woff2" | relURL }}">
+<style>
+@font-face{font-family:"Anybody";font-weight:100 900;font-stretch:50% 150%;font-display:swap;src:url("{{ "fonts/anybody-latin.woff2" | relURL }}") format("woff2")}{{ range slice 400 500 600 700 }}
 @font-face{font-family:"Hind Siliguri";font-weight:{{ . }};font-display:swap;src:url("{{ printf "fonts/hind-siliguri-latin-%d-normal.woff2" . | relURL }}") format("woff2")}{{ end }}
 </style>
