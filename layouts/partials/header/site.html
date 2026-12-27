@@ -1,0 +1,11 @@
+<div class="bar">
+  <a class="brand" href="{{ "" | relURL }}">{{ site.Title }}</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" aria-label="Main">
+    {{ range site.Menus.main }}<a href="{{ "" | relURL }}{{ .URL }}">{{ .Name }}</a>
+    {{ end }}
+  </nav>
+  <button id="appearance-switcher" type="button" aria-label="Switch between light and dark">
+    <span class="when-light">{{ partial "icon.html" "moon" }}</span><span class="when-dark">{{ partial "icon.html" "sun" }}</span>
+  </button>
+</div>

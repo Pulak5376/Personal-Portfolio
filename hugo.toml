@@ -24,29 +24,41 @@ disableKinds = ["taxonomy", "term", "RSS"]
 [params]
   colorScheme = "slate" # page colours are set in assets/css/custom.css
   defaultAppearance = "light"
-  autoSwitchAppearance = false
+  autoSwitchAppearance = true
   enableSearch = false
   disableImageZoom = true
   defaultSocialImage = "img/pulak-deb-nath.jpg"
   [params.header]
-    layout = "basic"
+    layout = "site" # layouts/partials/header/site.html
   [params.footer]
-    showAppearanceSwitcher = false
+    showAppearanceSwitcher = true
     showScrollToTop = false
 
 [[menus.main]]
-  name = "Publications"
-  pageRef = "publications"
+  name = "About"
+  url = "#about"
   weight = 10
 [[menus.main]]
-  name = "Datasets"
-  pageRef = "datasets"
+  name = "Publications"
+  url = "#publications"
   weight = 20
 [[menus.main]]
-  name = "Projects"
-  pageRef = "projects"
+  name = "Datasets"
+  url = "#datasets"
   weight = 30
 [[menus.main]]
-  name = "CV"
-  pageRef = "cv"
+  name = "Projects"
+  url = "#projects"
   weight = 40
+[[menus.main]]
+  name = "Experience"
+  url = "#experience"
+  weight = 50
+[[menus.main]]
+  name = "Skills"
+  url = "#skills"
+  weight = 60
+[[menus.main]]
+  name = "Contact"
+  url = "#contact"
+  weight = 70

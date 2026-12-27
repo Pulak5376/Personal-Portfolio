@@ -5,7 +5,7 @@ https://pulak5376.github.io/Personal-Portfolio/
 
 ## Update the content
 
-All text lives in `data/cv.yaml`: publications, datasets, projects, education, awards.
+The site is one page. All text lives in `data/cv.yaml`: publications, datasets, projects, education, awards.
 To change the CV, replace `static/cv.pdf`. The photo is `assets/img/pulak-deb-nath.jpg`.
 Colours are at the top of `assets/css/custom.css`.
 

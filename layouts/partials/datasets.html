@@ -1,7 +1,0 @@
-<table class="data">
-  <thead><tr><th scope="col">Dataset</th><th scope="col" class="n">Classes</th><th scope="col" class="n">Images</th></tr></thead>
-  <tbody>{{ range hugo.Data.cv.datasets }}
-    <tr><td><a href="https://data.mendeley.com/datasets/{{ .id }}">{{ .name }}</a><span>{{ .about }}</span></td>
-      <td class="n">{{ .classes }}</td><td class="n">{{ lang.FormatNumber 0 .images }}</td></tr>{{ end }}
-  </tbody>
-</table>

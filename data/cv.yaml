@@ -2,33 +2,38 @@ email: "nath15-5376@diu.edu.bd"
 links:
   - {name: "Google Scholar", url: "https://scholar.google.com/citations?user=7b__oVgAAAAJ&hl=en"}
   - {name: "GitHub", url: "https://github.com/Pulak5376"}
-intro:
-  - "I am an MSc student and teaching assistant in Computer Science and Engineering at Daffodil International University, Dhaka."
-  - "My research is in computer vision. Most of it is about recognising plant diseases from leaf photos, and I have also worked on diabetic retinopathy, road signs and traditional crafts."
+role: "MSc student and teaching assistant in Computer Science and Engineering"
+lead: "I research computer vision, mostly recognising plant diseases from leaf photos, often with explainable models."
+facts:
+  - {name: "University", text: "Daffodil International University"}
+  - {name: "Major", text: "Data Science"}
+  - {name: "Location", text: "Dhaka, Bangladesh"}
+about:
+  - "I am an MSc student in Computer Science and Engineering at Daffodil International University, where I also completed my BSc. Since April 2026 I have been a teaching assistant in the same department."
+  - "As an undergraduate I did research at the 4IR Research Cell and the Health Informatics Research Lab. I have six published conference papers and two more that have been presented. Most are about crops and leaf diseases; the others cover diabetic retinopathy, road signs and traditional crafts."
+  - "I have also contributed to eight open image datasets from Bangladesh, so other researchers can train and test on local data."
 interests: [Computer vision, deep learning, artificial intelligence, machine learning, agricultural technology, healthcare technology, mobile computing, educational technology]
 
-# Each paper is one vein of the leaf on the home page; label is the word shown at its tip.
-# selected: true lists the paper on the home page
 publications:
-  - {id: "sweet-orange", label: "Sweet orange", year: 2026, topic: "Agriculture", selected: true, title: "SO-EnsNet: An ensemble model for sweet orange leaf disease classification", authors: "Al Rahat, A., Enam, Md. A., Ayon, R., **Nath, P. D.**, Arpon, Md. A. S., & Rafid, M. E. A.", venue: "Lecture Notes in Networks and Systems, 607–618", doi: "10.1007/978-3-032-15764-5_43"}
-  - {id: "rice-seeds", label: "Rice seeds", year: 2026, topic: "Agriculture", title: "Automated rice variety classification using CNN and SHAP interpretability: A study on Bangladeshi rice seeds", authors: "Ayon, R., Al Rahat, A., Iftekharul Alam, Md., Asif Shahriar Arpon, Md., **Nath, P. D.**, & Zaman, Z.", venue: "Lecture Notes in Networks and Systems, 150–161", doi: "10.1007/978-3-032-15346-3_11"}
-  - {id: "pumpkin", label: "Pumpkin", year: 2026, topic: "Agriculture", title: "Analysis of domain shift and probability-level late fusion in CNN-based pumpkin leaf disease classification", venue: "IEEE WIECON-ECE 2026", status: "Presented"}
-  - {id: "retina", label: "Retina", year: 2025, topic: "Healthcare", selected: true, title: "Rank_MRX: An explainable deep ensemble framework with SHAP integration for accurate multi-stage diabetic retinopathy detection", authors: "Shahriar Arpon, M. A., Raha, B. A., Siam, M. S., Shitol, M. I., **Nath, P. D.**, & Fayaz, S. A.", venue: "28th International Conference on Computer and Information Technology (ICCIT), 2623–2628", doi: "10.1109/iccit68739.2025.11491814"}
-  - {id: "medicinal-leaves", label: "Medicinal leaves", year: 2025, topic: "Agriculture", selected: true, title: "MedLeafNet: A novel CNN framework for interpretable multi-species medicinal leaf disease classification using SHAP and LIME", authors: "Rafee, S. A. B., Arpon, M. A. S., Islam, M. A., Oishy, F. A., Ahmed, S. R., & **Nath, P. D.**", venue: "28th International Conference on Computer and Information Technology (ICCIT), 2389–2394", doi: "10.1109/iccit68739.2025.11491517"}
-  - {id: "road-signs", label: "Road signs", year: 2025, topic: "Road signs", selected: true, title: "Bangladeshi road traffic sign detection and navigation using deep learning", authors: "Komol, T. A., Riti, R. J., **Nath, P. D.**, Al Noman, A., Sharmin, S., & Noori, S. R. H.", venue: "International Conference on Electrical, Computer and Communication Engineering (ECCE), 1–6", doi: "10.1109/ecce64574.2025.11013489"}
-  - {id: "crafts", label: "Crafts", year: 2025, topic: "Crafts", title: "Traditional art and craft item recognition using deep learning", authors: "Komol, T. A., Riti, R. J., **Nath, P. D.**, Datta, S., Sharmin, S., & Noori, S. R. H.", venue: "International Conference on Electrical, Computer and Communication Engineering (ECCE), 1–6", doi: "10.1109/ecce64574.2025.11013395"}
-  - {id: "rubber-leaf", label: "Rubber leaf", year: 2025, topic: "Agriculture", title: "RubberViT-Lite: A lightweight Vision Transformer for accurate classification of rubber leaf diseases with explainable AI", venue: "International Conference on Intelligent Data Analysis and Applications (IDAA 2025)", status: "Presented"}
+  - {year: 2026, topic: "Agriculture", title: "SO-EnsNet: An ensemble model for sweet orange leaf disease classification", authors: "Al Rahat, A., Enam, Md. A., Ayon, R., **Nath, P. D.**, Arpon, Md. A. S., & Rafid, M. E. A.", venue: "Lecture Notes in Networks and Systems, 607–618", doi: "10.1007/978-3-032-15764-5_43"}
+  - {year: 2026, topic: "Agriculture", title: "Automated rice variety classification using CNN and SHAP interpretability: A study on Bangladeshi rice seeds", authors: "Ayon, R., Al Rahat, A., Iftekharul Alam, Md., Asif Shahriar Arpon, Md., **Nath, P. D.**, & Zaman, Z.", venue: "Lecture Notes in Networks and Systems, 150–161", doi: "10.1007/978-3-032-15346-3_11"}
+  - {year: 2026, topic: "Agriculture", title: "Analysis of domain shift and probability-level late fusion in CNN-based pumpkin leaf disease classification", venue: "IEEE WIECON-ECE 2026", status: "Presented"}
+  - {year: 2025, topic: "Healthcare", title: "Rank_MRX: An explainable deep ensemble framework with SHAP integration for accurate multi-stage diabetic retinopathy detection", authors: "Shahriar Arpon, M. A., Raha, B. A., Siam, M. S., Shitol, M. I., **Nath, P. D.**, & Fayaz, S. A.", venue: "28th International Conference on Computer and Information Technology (ICCIT), 2623–2628", doi: "10.1109/iccit68739.2025.11491814"}
+  - {year: 2025, topic: "Agriculture", title: "MedLeafNet: A novel CNN framework for interpretable multi-species medicinal leaf disease classification using SHAP and LIME", authors: "Rafee, S. A. B., Arpon, M. A. S., Islam, M. A., Oishy, F. A., Ahmed, S. R., & **Nath, P. D.**", venue: "28th International Conference on Computer and Information Technology (ICCIT), 2389–2394", doi: "10.1109/iccit68739.2025.11491517"}
+  - {year: 2025, topic: "Road signs", title: "Bangladeshi road traffic sign detection and navigation using deep learning", authors: "Komol, T. A., Riti, R. J., **Nath, P. D.**, Al Noman, A., Sharmin, S., & Noori, S. R. H.", venue: "International Conference on Electrical, Computer and Communication Engineering (ECCE), 1–6", doi: "10.1109/ecce64574.2025.11013489"}
+  - {year: 2025, topic: "Crafts", title: "Traditional art and craft item recognition using deep learning", authors: "Komol, T. A., Riti, R. J., **Nath, P. D.**, Datta, S., Sharmin, S., & Noori, S. R. H.", venue: "International Conference on Electrical, Computer and Communication Engineering (ECCE), 1–6", doi: "10.1109/ecce64574.2025.11013395"}
+  - {year: 2025, topic: "Agriculture", title: "RubberViT-Lite: A lightweight Vision Transformer for accurate classification of rubber leaf diseases with explainable AI", venue: "International Conference on Intelligent Data Analysis and Applications (IDAA 2025)", status: "Presented"}
 
 # image and class counts come from each dataset's Mendeley Data page
 datasets:
-  - {name: MedicinalLeafBD, id: 2p2k5bt2pg, images: 8500, classes: 20, shape: leaf, about: "Medicinal plant leaves found in Bangladesh"}
-  - {name: BDRoadSigns, id: rnkd74xdtr, images: 5135, classes: 18, shape: sign, about: "Bangladeshi traffic signs, photographed in Dhaka, Rajshahi and elsewhere"}
-  - {name: BDRubberLeaf, id: 4kjz78m7x5, images: 4066, classes: 8, shape: leaf, about: "Rubber leaf diseases, from a rubber garden in Sreemangal"}
-  - {name: Java Plum Leaf, id: cv6tvb5wck, images: 2940, classes: 10, shape: leaf, about: "Java plum leaf conditions, collected in Ashulia, Savar"}
-  - {name: BDHogPlumLeaf, id: n735p2mzfy, images: 2755, classes: 6, shape: leaf, about: "Hog plum (deshi amra) leaf diseases, collected in Sylhet"}
-  - {name: Paan_Pata, id: 47d4txp3dx, images: 2400, classes: 3, shape: leaf, about: "Betel leaf diseases from Khashia Punji, Sreemangal. The count includes augmented images."}
-  - {name: CitrusLeafVision, id: 4dmgghmj3n, images: 1238, classes: 8, shape: leaf, about: "Lemon leaf diseases, collected in Kamalganj, Moulvibazar"}
-  - {name: Cactus, id: 584brzwsrs, images: 729, classes: 5, shape: cactus, about: "Cactus types from nurseries in Khagan, Ashulia and Savar"}
+  - {name: MedicinalLeafBD, id: 2p2k5bt2pg, images: 8500, classes: 20, about: "Medicinal plant leaves found in Bangladesh"}
+  - {name: BDRoadSigns, id: rnkd74xdtr, images: 5135, classes: 18, about: "Bangladeshi traffic signs, photographed in Dhaka, Rajshahi and elsewhere"}
+  - {name: BDRubberLeaf, id: 4kjz78m7x5, images: 4066, classes: 8, about: "Rubber leaf diseases, from a rubber garden in Sreemangal"}
+  - {name: Java Plum Leaf, id: cv6tvb5wck, images: 2940, classes: 10, about: "Java plum leaf conditions, collected in Ashulia, Savar"}
+  - {name: BDHogPlumLeaf, id: n735p2mzfy, images: 2755, classes: 6, about: "Hog plum (deshi amra) leaf diseases, collected in Sylhet"}
+  - {name: Paan_Pata, id: 47d4txp3dx, images: 2400, classes: 3, about: "Betel leaf diseases from Khashia Punji, Sreemangal. The count includes augmented images."}
+  - {name: CitrusLeafVision, id: 4dmgghmj3n, images: 1238, classes: 8, about: "Lemon leaf diseases, collected in Kamalganj, Moulvibazar"}
+  - {name: Cactus, id: 584brzwsrs, images: 729, classes: 5, about: "Cactus types from nurseries in Khagan, Ashulia and Savar"}
 
 projects:
   - title: "Smart agriculture monitoring and automation"
