@@ -1,0 +1,3 @@
+<ol class="time">{{ range . }}
+  <li><p class="when">{{ .when }}</p><h4>{{ .title }}</h4><p>{{ .org }}</p>{{ with .text }}<p class="soft">{{ . }}</p>{{ end }}</li>{{ end }}
+</ol>

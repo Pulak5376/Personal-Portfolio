@@ -1,0 +1,4 @@
+<style>
+@font-face{font-family:"Red Hat Display";font-weight:300 900;font-display:swap;src:url("{{ "fonts/red-hat-display-latin.woff2" | relURL }}") format("woff2")}{{ range slice 400 500 600 700 }}
+@font-face{font-family:"Hind Siliguri";font-weight:{{ . }};font-display:swap;src:url("{{ printf "fonts/hind-siliguri-latin-%d-normal.woff2" . | relURL }}") format("woff2")}{{ end }}
+</style>
