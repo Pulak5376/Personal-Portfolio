@@ -1,0 +1,79 @@
+{{ define "main" }}
+{{ $d := hugo.Data.cv }}
+<section class="hero" id="top">
+  {{ with resources.Get "img/pulak-deb-nath.jpg" }}
+  <div class="photo"><img src="{{ .RelPermalink }}" width="800" height="800" alt="Portrait of Pulak Deb Nath"></div>{{ end }}
+  <div class="who">
+    <h1>{{ site.Title }}</h1>
+    <p class="role">{{ $d.role }}</p>
+    <p class="lead">{{ $d.lead }}</p>
+    <p class="acts"><a class="btn main" href="{{ "cv.pdf" | relURL }}">Download CV</a> <a class="btn" href="#publications">See publications</a></p>
+    <dl>{{ range $d.facts }}<div><dt>{{ .name }}</dt><dd>{{ .text }}</dd></div>{{ end }}</dl>
+    <p class="ways">
+      <a href="mailto:{{ $d.email }}">{{ partial "icon.html" "email" }}Email</a>
+      {{ range $d.links }}<a href="{{ .url }}">{{ partial "icon.html" (.name | urlize) }}{{ .name }}</a>
+      {{ end }}
+    </p>
+  </div>
+</section>
+
+<section class="sec" id="about"><div class="in split">
+  <h2>About</h2>
+  <div class="text">{{ range $d.about }}<p>{{ . }}</p>{{ end }}
+    <h3>Research interests</h3><p>{{ delimit $d.interests ", " }}.</p></div>
+</div></section>
+
+<section class="sec tint" id="publications"><div class="in">
+  <h2>Publications</h2>
+  {{ range $y := slice 2026 2025 }}
+  <div class="split year"><h3>{{ $y }}</h3>
+  <ol class="pubs">{{ range where $d.publications "year" $y }}
+    {{ $venue := replaceRE `(\d)–(\d)` "$1⁠–⁠$2" .venue }}
+    <li><h4>{{ .title }}</h4>
+      {{ with .authors }}<p>{{ . | markdownify }}</p>{{ end }}
+      <p class="soft">{{ $venue }}{{ with .status }}. {{ . }}{{ end }}</p>
+      {{ if .doi }}<p class="do"><a href="https://doi.org/{{ .doi }}">Read paper</a>
+        <button type="button" data-reference="{{ replace .authors "**" "" }} ({{ .year }}). {{ .title }}. {{ .venue }}. https://doi.org/{{ .doi }}">Copy citation</button></p>{{ end }}</li>{{ end }}
+  </ol></div>{{ end }}
+</div></section>
+
+<section class="sec" id="datasets"><div class="in">
+  <h2>Datasets</h2>
+  <p class="under">Eight open image datasets on Mendeley Data. Each name links to the files, contributors and DOI.</p>
+  <table>
+    <thead><tr><th scope="col">Dataset</th><th scope="col" class="n">Classes</th><th scope="col" class="n">Images</th><th class="b" aria-hidden="true"></th></tr></thead>
+    <tbody>{{ range $d.datasets }}
+      <tr><td><a href="https://data.mendeley.com/datasets/{{ .id }}">{{ .name }}</a><span>{{ .about }}</span></td>
+        <td class="n">{{ .classes }}</td><td class="n">{{ lang.FormatNumber 0 .images }}</td>
+        <td class="b" aria-hidden="true"><i style="width:{{ div (mul .images 100.0) 8500.0 | printf "%.1f" }}%"></i></td></tr>{{ end }}
+    </tbody>
+  </table>
+</div></section>
+
+<section class="sec deep" id="projects"><div class="in">
+  <h2>Projects</h2>
+  <div class="two">{{ range $d.projects }}
+    <article><h3>{{ .title }}</h3><p class="soft">{{ .meta }}</p><p>{{ .text }}</p>
+      <ul>{{ range .points }}<li>{{ . }}</li>{{ end }}</ul>
+      {{ with .code }}<p><a class="btn" href="{{ . }}">{{ partial "icon.html" "github" }}View code</a></p>{{ end }}</article>{{ end }}
+  </div>
+</div></section>
+
+<section class="sec" id="experience"><div class="in two">
+  <div><h2>Experience</h2>{{ partial "timeline.html" $d.experience }}</div>
+  <div id="education"><h2>Education</h2>{{ partial "timeline.html" $d.education }}</div>
+</div></section>
+
+<section class="sec tint" id="skills"><div class="in">
+  <h2>Skills and activities</h2>
+  <div class="lists">{{ range $d.lists }}<div><h3>{{ .name }}</h3><ul>{{ range .items }}<li>{{ . }}</li>{{ end }}</ul></div>{{ end }}</div>
+</div></section>
+
+<section class="sec" id="contact"><div class="in split">
+  <h2>Contact</h2>
+  <div class="text"><p>For research questions, collaboration or teaching, email is the best way to reach me.</p>
+    <p class="mail"><a href="mailto:{{ $d.email }}">{{ $d.email }}</a></p>
+    <p>Department of Computer Science and Engineering<br>Daffodil International University, Dhaka, Bangladesh</p></div>
+</div></section>
+{{ with resources.Get "js/site.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>{{ end }}
+{{ end }}
