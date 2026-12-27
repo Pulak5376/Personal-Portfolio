@@ -1,0 +1,7 @@
+{{ define "main" }}
+<h1 class="p-title">{{ .Title }}</h1>
+<p>Titles link to the published paper. A current list with citations is on <a class="p-a" href="{{ (index hugo.Data.cv.links 0).url }}">Google Scholar</a>.</p>
+{{ range $y := slice 2026 2025 }}
+<section class="p-sec"><h2>{{ $y }}</h2><ul class="p-pubs">{{ range where hugo.Data.cv.publications "year" $y }}{{ partial "pub.html" . }}{{ end }}</ul></section>
+{{ end }}
+{{ end }}
