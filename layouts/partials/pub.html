@@ -1,0 +1,5 @@
+<li>
+  <h3>{{ with .doi }}<a href="https://doi.org/{{ . }}">{{ $.title }}</a>{{ else }}{{ .title }}{{ end }}</h3>
+  {{ with .authors }}<p>{{ . | markdownify }}</p>{{ end }}
+  <p class="p-meta">{{ .venue }}.{{ if not (in .venue (string .year)) }} {{ .year }}.{{ end }}{{ with .status }} {{ . }}.{{ end }}</p>
+</li>

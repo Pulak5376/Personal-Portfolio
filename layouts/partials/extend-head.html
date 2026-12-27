@@ -1,0 +1,3 @@
+<style>{{ range slice 400 500 600 700 }}
+@font-face{font-family:"Hind Siliguri";font-weight:{{ . }};font-display:swap;src:url("{{ printf "fonts/hind-siliguri-latin-%d-normal.woff2" . | relURL }}") format("woff2")}{{ end }}
+</style>
